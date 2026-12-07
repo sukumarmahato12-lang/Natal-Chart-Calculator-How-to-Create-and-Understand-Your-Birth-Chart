@@ -100,4 +100,4 @@ Yes. Both systems interpret planetary placements differently and use different c
 
 Exploring your birth chart can be an enjoyable way to learn more about astrology and its traditional interpretations. A **Natal Chart Calculator** gives you a starting point to understand your planetary positions, zodiac signs, and astrological houses.
 
-Take your time, explore each placement, and enjoy discovering the connections between different parts of your chart. Whether you are interested in a free horoscope, Vedic astrology reading, or a deeper astrology chart interpretation, your journey can begin with understanding the sky at the moment you were born.
+Take your time, explore each placement, and enjoy discovering the connections between different parts of your chart. Whether you are interested in a free horoscope, Vedic astrology reading, or a deeper astrology chart interpretation, your journey can begin with understanding the sky at the moment you were born.(Additional Information){http://zealer.co.in/}
